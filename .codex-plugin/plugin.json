@@ -1,0 +1,15 @@
+{
+  "name": "snow-sidebar",
+  "version": "1.0.0",
+  "description": "Codex 内置浏览器侧栏，包含白龙娘、用量、扩展和便签。",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "雪鳞侧栏",
+    "shortDescription": "查看本机用量、插件和便签",
+    "category": "Productivity",
+    "brandColor": "#A898F5",
+    "defaultPrompt": [
+      "打开雪鳞侧栏"
+    ]
+  }
+}
